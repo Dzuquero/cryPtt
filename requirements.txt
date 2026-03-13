@@ -1,0 +1,12 @@
+
+fastapi
+uvicorn
+sqlalchemy
+psycopg2-binary
+aiohttp
+celery
+redis
+pydantic
+pytest
+alembic
+python-dotenv
