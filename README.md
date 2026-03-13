@@ -1,5 +1,5 @@
 
-# Crypto Price Service
+# CPService
 
 Collect BTC and ETH index price from Deribit every minute.
 
